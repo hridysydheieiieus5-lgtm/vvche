@@ -40,7 +40,7 @@ export default function Home() {
         </svg>
         <div className="flex flex-col items-center text-center">
           <h1 className="max-w-xs text-2xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            Ready for your first task
+            你好
           </h1>
         </div>
       </main>
